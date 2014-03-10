@@ -1,9 +1,9 @@
 The DualShock 4 controller may not work with all bluetooth dongles out there. 2.0 devices especially seems to have problems. This is a list of dongles and their compatibility.
 
-| Manufacturer  | Model     | Bluetooth  | Compatibility | Notes |
-| ------------- | --------- | ---------- | ------------- | ----- |
-| Asus | P8Z68-V (motherboard) | 2.1+EDR | :thumbsup: | 
-| Telewell | Nano Dongle Bluetooth (usb) | 4.0 LE + EDR | :thumbsup: | 
+| Manufacturer | Model         | Type        | Bluetooth    | Compatibility | Notes |
+| ------------ | ------------- | ----------- | ------------ | ------------- | ----- |
+| Asus         | P8Z68-V       | motherboard | 2.1 + EDR    | :thumbsup:    |       |
+| Telewell     | Nano Dongle Bluetooth | usb | 4.0 LE + EDR | :thumbsup:    |       |
 
 
 ### Possible workarounds for dongles that may not want to cooperate immediately
