@@ -8,6 +8,7 @@ The DualShock 4 controller may not work with all bluetooth dongles out there. 2.
 | Kinivo       | BTD- 400      | usb         | 4.0 LE + EDR | :thumbsdown:  |  Connects but lags with low signal warning    |
 | Kinivo       | BTD- 300      | usb         | 3.0 + EDR | :thumbsdown:     |  Connects but lags with low signal warning    |
 | StarTech     | USBBT1EDR4    | usb         | 4.0 LE + EDR | :thumbsdown:  |  Connects but lags with low signal warning    |
+| Intel        | 7260 AC       | PCIe        | 4.0 LE + EDR | :thumbsdown:  | Connects but lags with low signal warning
 
 ### Possible workarounds for dongles that may not want to cooperate immediately
 
