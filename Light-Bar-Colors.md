@@ -25,3 +25,5 @@ A lot of the colors tested would appear on the LED as white or a really light co
 
 You can set the color you want from the command line by doing:
 `$ ds4drv --led ff0000 --next-controller --led 199600` or you can pre-set it in the [ds4drv.conf](https://github.com/chrippa/ds4drv/blob/master/ds4drv.conf) on `line 39`, `line 59`, and `line 64`.
+
+Have fun with it and set the colors you want.
