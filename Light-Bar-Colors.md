@@ -1,4 +1,6 @@
-You can change the color of the light bar using the following HEX Codes provided below which have been tested to work when using `ds4drv` command. Some colors will look same following the ones listed proceeded after the forward slash, but produce the same colors, _ie: HEX code `000000` (black) turns Light bar off completely._
+You can change the color of the light bar using the following HEX Codes provided below which have been tested to work when using `ds4drv` command. Some colors will look same following the ones listed proceeded after the forward slash, but produce the same colors
+
+_ie: HEX code `000000` (black) turns Light bar off completely._
 
 ```
 LED Color Profiles:
