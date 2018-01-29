@@ -6,7 +6,10 @@ _ie: HEX code `000000` (black) turns Light bar off completely._
 LED Color Profiles:
 
  Light Bar OFF  = 000000
-
+ 
+ # Any of the color HEX Codes listed will produce same or similar color result.
+ # Only use 1 per line per profile config.
+ 
  Blue (def.)   = 0000ff / 000fff / 110196 / 070496
  Red           = ff0000 / ff0f0f / 340000 / 990000
  Yellow        = fff000 / ffff00 / f0ff0f / f0ff00 / 678901
