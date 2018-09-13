@@ -1,2 +1,2 @@
-_**Contributors:**_
-_[@Alkaris](https://github.com/Alkaris)_
+_**Contributors:**_ _[@chrippa](https://github.com/chrippa),
+[@Alkaris](https://github.com/Alkaris), [@tonybaltovski](https://github.com/tonybaltovski), [@atomnuker](https://github.com/atomnuker), [@markubiak](https://github.com/markubiak), [@ImNtReal](https://github.com/ImNtReal), [@keberos](https://github.com/keberos), [@Ape](https://github.com/Ape)_
