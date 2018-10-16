@@ -10,6 +10,7 @@ The DualShock 4 controller may not work with all bluetooth dongles out there. 2.
 | StarTech     | USBBT1EDR4    | usb         | 4.0 LE + EDR | :thumbsdown:  |  Connects but lags with low signal warning    |
 | Intel        | 7260 AC       | PCIe        | 4.0 LE + EDR | :thumbsdown:  | Connects but lags with low signal warning
 | Atheros      | AR3011        | usb | 2.1 + EDR    | :thumbsup:    |       |
+| Pluigable    | USB-BT4LE     | usb | 4.0 + EDR    | :thumbsup:    | Broadcom BCM20702, works with Rpi-3B+      |
 
 ### Possible workarounds for dongles that may not want to cooperate immediately
 
