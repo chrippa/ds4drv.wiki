@@ -3,15 +3,16 @@ The DualShock 4 controller may not work with all bluetooth dongles out there. 2.
 | Manufacturer | Model         | Type        | Bluetooth    | Compatibility | Notes |
 | ------------ | ------------- | ----------- | ------------ | ------------- | ----- |
 | Asus         | P8Z68-V       | motherboard | 2.1 + EDR    | :thumbsup:    |       |
-| Azio         | BTD-V201      | usb         | 2.1 + EDR    | :thumbsup:    |       |
-| Generic      | CSR8510 chipset | 4.0 LE + EDR |  4.0 LE + EDR | :thumbsdown:    |       |
-| IOgear       | GBU421        | usb         | 2.1 + EDR    | :thumbsup: *  |  2 Controller Max     |
-| Kinivo       | BTD- 400      | usb         | 4.0 LE + EDR | :thumbsdown:  |  Connects but lags with low signal warning    |
-| Kinivo       | BTD- 300      | usb         | 3.0 + EDR | :thumbsdown:     |  Connects but lags with low signal warning    |
-| StarTech     | USBBT1EDR4    | usb         | 4.0 LE + EDR | :thumbsdown:  |  Connects but lags with low signal warning    |
+| Asus         | USB-BT400     | usb         | 4.0 LE       | :thumbsup:    |       |
+| Atheros      | AR3011        | usb | 2.1 + EDR    | :thumbsup:    |       |       
+| Azio         | BTD-V201      | usb         | 2.1 + EDR    | :thumbsup:    |       |     
+| Generic      | CSR8510 chipset | 4.0 LE + EDR |  4.0 LE + EDR | :thumbsdown:    |       | 
+| IOgear       | GBU421        | usb         | 2.1 + EDR    | :thumbsup: *  |  2 Controller Max     | 
 | Intel        | 7260 AC       | PCIe        | 4.0 LE + EDR | :thumbsdown:  | Connects but lags with low signal warning
-| Atheros      | AR3011        | usb | 2.1 + EDR    | :thumbsup:    |       |
-| Plugable    | USB-BT4LE     | usb | 4.0 + EDR    | :thumbsup:    | Broadcom BCM20702, works with Rpi-3B+      |
+| Kinivo       | BTD- 300      | usb         | 3.0 + EDR | :thumbsdown:     |  Connects but lags with low signal warning    |
+| Kinivo       | BTD- 400      | usb         | 4.0 LE + EDR | :thumbsdown:  |  Connects but lags with low signal warning    |
+| Plugable     | USB-BT4LE     | usb | 4.0 + EDR    | :thumbsup:    | Broadcom BCM20702, works with Rpi-3B+      |
+| StarTech     | USBBT1EDR4    | usb         | 4.0 LE + EDR | :thumbsdown:  |  Connects but lags with low signal warning  |
 
 ### Possible workarounds for dongles that may not want to cooperate immediately
 
