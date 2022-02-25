@@ -4,8 +4,9 @@ The DualShock 4 controller may not work with all bluetooth dongles out there. 2.
 | ------------ | ------------- | ----------- | ------------ | ------------- | ----- |
 | Asus         | P8Z68-V       | motherboard | 2.1 + EDR    | :thumbsup:    |       |
 | Asus         | USB-BT400     | usb         | 4.0 LE       | :thumbsup:    |       |
-| Atheros      | AR3011        | usb | 2.1 + EDR    | :thumbsup:    |       |       
-| Azio         | BTD-V201      | usb         | 2.1 + EDR    | :thumbsup:    |       |     
+| Atheros      | AR3011        | usb         | 2.1 + EDR    | :thumbsup:    |       |
+| Azio         | BTD-V201      | usb         | 2.1 + EDR    | :thumbsup:    |       |
+| TP-Link      | UB400         | usb         | 4.0 LE       | :thumbsup:    | Works great when connected to always on USB port |
 | Generic      | CSR8510 chipset | 4.0 LE + EDR |  4.0 LE + EDR | :thumbsdown:    |       | 
 | IOgear       | GBU421        | usb         | 2.1 + EDR    | :thumbsup: *  |  2 Controller Max     | 
 | Intel        | 7260 AC       | PCIe        | 4.0 LE + EDR | :thumbsdown:  | Connects but lags with low signal warning
